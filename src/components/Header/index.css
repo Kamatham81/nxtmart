@@ -1,0 +1,79 @@
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background:#ffffff;
+    border-bottom:1px solid #eee;
+  }
+  
+  .nav{
+    display:flex;
+    gap:20px;
+    align-items:center;
+  }
+  
+  .cart-link{
+    position:relative;
+  }
+  
+  .cart-badge{
+    position:absolute;
+    top:-8px;
+    right:-12px;
+    background:red;
+    color:white;
+    font-size:12px;
+    padding:2px 6px;
+    border-radius:50%;
+  }
+  .header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    border-bottom:1px solid #ddd;
+    background:#ffffff;
+   }
+   
+   .logo-container{
+    display:flex;
+    align-items:center;
+    gap:10px;
+   }
+   
+   .logo-img{
+    width:40px;
+    height:40px;
+   }
+   
+   .logo-text{
+    font-size:24px;
+    font-weight:bold;
+    color:#27ae60;
+   }
+   
+   .nav{
+    display:flex;
+    gap:30px;
+    align-items:center;
+   }
+   
+   .nav a{
+    text-decoration:none;
+    font-weight:500;
+    color:#333;
+   }
+   
+   .nav a:hover{
+    color:#27ae60;
+   }
+   
+   .logout-btn{
+    padding:8px 16px;
+    background:#27ae60;
+    border:none;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+   }

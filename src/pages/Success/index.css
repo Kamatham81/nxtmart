@@ -1,0 +1,23 @@
+.success-container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+  }
+  
+  .success-img{
+    width:120px;
+    margin-bottom:20px;
+  }
+  
+  button{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    background:#2ecc71;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+  }

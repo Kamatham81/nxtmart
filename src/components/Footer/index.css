@@ -1,0 +1,18 @@
+.footer{
+    background:#f5f5f5;
+    padding:20px;
+    text-align:center;
+    margin-top:40px;
+  }
+  
+  .social-icons{
+    margin-top:10px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    font-weight:500;
+  }
+  
+  .social-icons span{
+    cursor:pointer;
+  }

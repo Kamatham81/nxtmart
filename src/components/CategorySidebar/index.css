@@ -1,0 +1,23 @@
+.sidebar{
+    width:220px;
+    border-right:1px solid #e5e5e5;
+    padding:20px;
+  }
+  
+  .category-title{
+    margin-bottom:15px;
+  }
+  
+  .category-list{
+    list-style:none;
+    padding:0;
+  }
+  
+  .category-item{
+    padding:10px 0;
+    cursor:pointer;
+  }
+  
+  .category-item:hover{
+    color:#2ecc71;
+  }
